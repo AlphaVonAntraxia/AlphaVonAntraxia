@@ -57,5 +57,5 @@ Connect
 
 ### Contact
 
-- Email: your.email@gmail.com
+- Email: aryansahani141@gmail.com
 - Open to technical discussions, research opportunities, and engineering collaborations.
