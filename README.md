@@ -54,3 +54,8 @@ My repositories reflect both my current technical capabilities and my ongoing jo
 Connect
 
 "GitHub" (https://github.com/AlphaVonAntraxia)
+
+### Contact
+
+- Email: your.email@gmail.com
+- Open to technical discussions, research opportunities, and engineering collaborations.
