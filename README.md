@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Aryan 
 
-<!--
-**AlphaVonAntraxia/AlphaVonAntraxia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Electrical Engineer | Robotics | Embedded Systems | Physical AI
 
-Here are some ideas to get you started:
+I'm an aspiring electrical engineer interested in building intelligent machines that connect software with the physical world.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests include:
+
+- 🤖 Robotics and autonomous navigation
+- ⚡ Electrical and embedded systems
+- 🧠 Artificial intelligence and machine learning
+- 🔬 Physical AI and intelligent robotic systems
+
+Featured Projects
+
+AVA-NAV — A 2D autonomous navigation simulator implementing A* and Dijkstra path-planning algorithms, with benchmarking and visual analysis.
+
+AVA-AI — Machine learning experiments focused on financial time-series forecasting.
+
+Crick-IN-AVA — A programming project exploring C/C++ development.
+
+Technologies
+
+"Python" · "C" · "C++" · "Machine Learning" · "Pygame" · "Git" · "GitHub"
+
+Current Focus
+
+- Improving my robotics and embedded systems knowledge.
+- Building practical engineering projects.
+- Exploring how AI can move beyond software and interact with the physical world.
+
+Connect
+
+"GitHub" (https://github.com/AlphaVonAntraxia)
